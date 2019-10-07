@@ -2,7 +2,7 @@
 The project vcs is git, and in order to maintain a clean repository, have uniform naming and other policies there should be a standard to approach common tasks, e.g. branching, merging, etc.
 ## Branching Strategy
 The project follows trunc based branching approach. The main branch is `master`, feature branches are derived from the `master` branch and merged back via pull request.
-[trink based approach](https://trunkbaseddevelopment.com/)
+[trunk based approach](https://trunkbaseddevelopment.com/)
 ## General Policies
 * merging to `master` happens only via pull requests at github, direct merging to `master` branch is prohibited
 * when deriving new branch from master, always make sure you have an up-to-date local copy of the `master` branch, see `git pull` command
